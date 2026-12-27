@@ -1,15 +1,15 @@
 {
-  "name": "notizy",
-  "displayName": "Notizy",
-  "version": "1.1.0",
-  "description": "Manage your Notizy workspace from your AI assistant: AI agents and their knowledge, customer conversations, contacts, WhatsApp templates, broadcasts and reports.",
-  "author": { "name": "Notizy", "email": "support@notizy.id", "url": "https://notizy.id" },
-  "homepage": "https://notizy.id",
-  "repository": "https://github.com/notizy-id/plugin",
+  "name": "nopini",
+  "displayName": "Nopini",
+  "version": "1.3.0",
+  "description": "Manage your Nopini workspace from your AI assistant: AI agents and their knowledge, customer conversations, contacts, WhatsApp templates, broadcasts and reports.",
+  "author": { "name": "Nopini", "email": "support@nopini.com", "url": "https://nopini.com" },
+  "homepage": "https://nopini.com",
+  "repository": "https://github.com/nopini/plugin",
   "license": "ISC",
   "keywords": ["whatsapp", "customer-support", "inbox", "chatbot", "broadcast", "crm"],
-  "documentationUrl": "https://github.com/notizy-id/plugin#readme",
-  "supportUrl": "https://notizy.id",
-  "privacyPolicyUrl": "https://notizy.id/privacy-policy",
-  "termsOfServiceUrl": "https://notizy.id/terms"
+  "documentationUrl": "https://github.com/nopini/plugin#readme",
+  "supportUrl": "https://nopini.com",
+  "privacyPolicyUrl": "https://nopini.com/privacy-policy",
+  "termsOfServiceUrl": "https://nopini.com/terms"
 }

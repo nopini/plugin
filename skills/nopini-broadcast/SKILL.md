@@ -1,9 +1,9 @@
 ---
-name: notizy-broadcast
-description: Plans, sends and measures a WhatsApp broadcast in Notizy, including audience, template, cost check and results. Use when the user wants to send a promotion, announcement or reminder to many Notizy contacts, or asks how a broadcast did.
+name: nopini-broadcast
+description: Plans, sends and measures a WhatsApp broadcast in Nopini, including audience, template, cost check and results. Use when the user wants to send a promotion, announcement or reminder to many Nopini contacts, or asks how a broadcast did.
 ---
 
-# Send a Notizy broadcast
+# Send a Nopini broadcast
 
 Reply in the user's language. A broadcast reaches real customers and can cost money, so nothing is sent without a clear yes to the final summary in step 4.
 

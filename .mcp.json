@@ -1,8 +1,8 @@
 {
   "mcpServers": {
-    "notizy": {
+    "nopini": {
       "type": "http",
-      "url": "https://api.notizy.id/mcp"
+      "url": "https://api.nopini.com/mcp"
     }
   }
 }

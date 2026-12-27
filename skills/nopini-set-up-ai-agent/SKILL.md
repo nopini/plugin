@@ -1,9 +1,9 @@
 ---
-name: notizy-set-up-ai-agent
-description: Sets up a Notizy AI agent that answers customers, from instructions and knowledge to testing and switching it on. Use when the user wants to create a Notizy AI agent or chatbot, or teach one from a website or documents.
+name: nopini-set-up-ai-agent
+description: Sets up a Nopini AI agent that answers customers, from instructions and knowledge to testing and switching it on. Use when the user wants to create a Nopini AI agent or chatbot, or teach one from a website or documents.
 ---
 
-# Set up a Notizy AI agent
+# Set up a Nopini AI agent
 
 Reply in the user's language. Write the agent's texts in the language its customers use.
 

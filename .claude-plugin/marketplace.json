@@ -1,12 +1,12 @@
 {
-  "name": "notizy-id",
-  "description": "Official Notizy plugin",
-  "owner": { "name": "Notizy", "email": "support@notizy.id" },
+  "name": "nopini",
+  "description": "Official Nopini plugin",
+  "owner": { "name": "Nopini", "email": "support@nopini.com" },
   "plugins": [
     {
-      "name": "notizy",
+      "name": "nopini",
       "source": "./",
-      "description": "Manage your Notizy workspace from your AI assistant: AI agents and their knowledge, customer conversations, contacts, WhatsApp templates, broadcasts and reports."
+      "description": "Manage your Nopini workspace from your AI assistant: AI agents and their knowledge, customer conversations, contacts, WhatsApp templates, broadcasts and reports."
     }
   ]
 }
